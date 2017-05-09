@@ -1,6 +1,6 @@
 Why - communicate decision of tools and processes chosen and why so that future needs or developers understand current position and options moving forward.
 
-This living document helps tell the story of the how and why of the front end development for the product LeveUp. Front end development combines many topics and integrates with many other processes and teams. Topics have options and tradeoffs of tools and processes. Tools may also have dependencies and versioning. In some instances, decisions may be made without the need for options. Future needs or changes may lead to a change in tool, dependency, or process. This product information allows for a shorter time to market in making a change with greater confidence in understanding dependencies as well as, possibly, the whole system.
+This living document helps tell the story of the how and why of the front end development for the product LeveUp. Front end development combines many topics and integrates with many other processes and teams. Topics have options and trade offs of tools and processes. Tools may also have dependencies and versioning. In some instances, decisions may be made without the need for options. Future needs or changes may lead to a change in tool, dependency, or process. This product information allows for a shorter time to market in making a change with greater confidence in understanding dependencies as well as, possibly, the whole system.
 
 
 
